@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>りすの道 メニュー</title>
+<meta name="description" content="ひばりヶ丘のウイスキーと燻製のお店「りすの道」のメニュー表">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="shop-sub">ウイスキーと燻製のお店</p>
+  <h1>りすの道</h1>
+  <p class="shop-info">ひばりヶ丘駅北口 徒歩4分 ／ 17:00〜翌2:00 ／ 年末年始も無休</p>
+</header>
+
+<div class="toolbar">
+  <div class="search-box">
+    <input id="search" type="search" placeholder="商品名で検索（例：燻製、山崎）" aria-label="メニュー検索">
+  </div>
+  <nav id="tabs" class="tabs" aria-label="カテゴリ"></nav>
+</div>
+
+<main id="menu" class="menu">
+  <div id="loading" class="state">
+    <div class="spinner" aria-hidden="true"></div>
+    <p>メニューを読み込んでいます…</p>
+  </div>
+  <div id="error" class="state" hidden>
+    <p>メニューを読み込めませんでした。</p>
+    <p class="state-sub">通信環境をご確認のうえ、もう一度お試しください。</p>
+    <button id="retry" type="button">再読み込み</button>
+  </div>
+  <div id="empty" class="state" hidden>
+    <p>該当するメニューがありません。</p>
+  </div>
+  <div id="sections"></div>
+</main>
+
+<footer class="site-footer">
+  <div id="footer-notes"></div>
+  <p id="version" class="version"></p>
+  <p class="footer-shop">りすの道｜東京都西東京市ひばりが丘北4-5-2 ／ 042-439-9574</p>
+  <p class="footer-line"><a href="https://lin.ee/Xd32R1F" target="_blank" rel="noopener">ご予約は公式LINEから</a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
